@@ -1,0 +1,29 @@
+// Promer na programa sa Bikol
+ilaag edad = 20
+
+kun edad >= 18 {
+    sabihon("Adulto ka na")
+} kundi {
+    sabihon("Aki ka pa")
+}
+
+gibuhon kuwadrado(x) {
+    ibalik x * x
+}
+
+para i hali 1 hasta 5 {
+    sabihon("An kuwadrado kan", i, "iyo", kuwadrado(i))
+}
+
+gibuhon fibonacci(n) {
+    kun n <= 1 { ibalik n }
+    ibalik fibonacci(n - 1) + fibonacci(n - 2)
+}
+sabihon("fibonacci(10) =", fibonacci(10))
+
+ilaag bilang = 3
+samantang bilang > 0 {
+    sabihon("Countdown:", bilang)
+    bilang = bilang - 1
+}
+sabihon("Tapos na!", tama asin dai sala)

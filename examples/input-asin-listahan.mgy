@@ -1,0 +1,30 @@
+// Input asin listahan sa Bikol
+ilaag pangaran = hapot("Ano an pangaran mo?")
+ilaag edad = numero(hapot("Pilan an edad mo?"))
+
+sabihon("Marhay na aldaw,", pangaran, "!")
+kun edad >= 18 {
+    sabihon("Adulto ka na")
+} kundi {
+    sabihon("Aki ka pa")
+}
+
+// Listahan
+ilaag prutas = ["mangga", "saging", "pinya"]
+dugang(prutas, "niyog")
+sabihon("An prutas:", prutas)
+sabihon("Pilan sinda?", halaba(prutas))
+sabihon("An enot:", prutas[0])
+prutas[1] = "lansones"
+
+para i hali 0 hasta halaba(prutas) - 1 {
+    sabihon(i + 1, ".", prutas[i])
+}
+
+// Kabuuan kan mga numero
+ilaag nota = [90, 85, 100]
+ilaag total = 0
+para i hali 0 hasta halaba(nota) - 1 {
+    total = total + nota[i]
+}
+sabihon("Total:", total, "Average:", bilog(total / halaba(nota)))

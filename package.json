@@ -1,0 +1,12 @@
+{
+  "name": "magayon",
+  "version": "0.1.0",
+  "description": "Magayon: programming language na Bikol an mga keyword, ginibo sa JavaScript",
+  "main": "magayon.js",
+  "bin": { "magayon": "magayon.js" },
+  "scripts": {
+    "halimbawa": "node magayon.js examples/halimbawa.mgy"
+  },
+  "keywords": ["programming-language", "interpreter", "bikol", "bicol", "philippines", "filipino"],
+  "license": "MIT"
+}
